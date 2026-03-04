@@ -4,7 +4,7 @@
 
 ---
 
-## ✅ Completed
+##  Completed
 
 ### Backend
 - [x] MongoDB connection setup
@@ -154,7 +154,7 @@
 ## Critical Path (Minimum Viable Product)
 
 For basic submission:
-1. Login page ✅
+1. Login page 
 2. Register page ⏸️
 3. Map page with static markers ⏸️
 4. Basic GPS tracking ⏸️

@@ -398,10 +398,10 @@ The main map interface showcases the complete location tracking system with thre
 - Leaflet interactive map with OpenStreetMap tiles
 - Blue marker indicating user's current GPS location
 - Multiple colored markers for different place categories:
-  - 🍽️ Red markers for restaurants
-  - ☕ Purple markers for cafes
-  - 🏛️ Orange markers for historical sites
-  - 🥾 Green markers for trails
+  -  Red markers for restaurants
+  -  Purple markers for cafes
+  -  Orange markers for historical sites
+  -  Green markers for trails
 - Zoom controls (bottom-left corner)
 - Find My Location button (bottom-right)
 - Dark-themed zoom controls matching overall design

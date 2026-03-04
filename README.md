@@ -8,7 +8,7 @@ A real-time location tracking web application built with the MERN stack (MongoDB
 
 ---
 
-## 🎯 Project Overview
+##  Project Overview
 
 Location Tracker is a full-stack web application that allows users to:
 - Register and authenticate securely
@@ -20,29 +20,29 @@ Location Tracker is a full-stack web application that allows users to:
 
 ---
 
-## ✨ Features Implemented
+##  Features Implemented
 
-### 🔐 Authentication System
+###  Authentication System
 - **User Registration** - Create account with username, email, and password
 - **Secure Login** - JWT-based authentication with token persistence
 - **Password Hashing** - bcrypt with 10 rounds for security
 - **Protected Routes** - Middleware-based route protection
 - **Auto-login** - Token stored in localStorage for session persistence
 
-### 🗺️ Interactive Map
+###  Interactive Map
 - **Leaflet Integration** - Professional interactive maps
 - **Dark Theme UI** - Consistent matte black design throughout
 - **Responsive Layout** - Collapsible sidebars for better map viewing
 - **OpenStreetMap Tiles** - Free, open-source map tiles
 - **Custom Controls** - Dark-themed zoom controls
 
-### 📍 Location Features
+###  Location Features
 - **GPS Tracking** - Browser Geolocation API for real-time position
 - **User Location Marker** - Blue dot showing current position
 - **Find My Location** - Quick button to recenter map on user
 - **Location Accuracy** - Display accuracy radius in meters
 
-### 🔍 Place Discovery
+###  Place Discovery
 - **Seeded Demo Data** - 34 curated places across 6 cities
   - Delhi, India
   - Mumbai, India
@@ -53,20 +53,20 @@ Location Tracker is a full-stack web application that allows users to:
   - Paris, France
 - **OpenStreetMap API Integration** - Fetch real places dynamically
 - **Category-based Markers** - Different icons for each type:
-  - 🍽️ Restaurants
-  - ☕ Cafes
-  - 🏛️ Historical Sites
-  - 🥾 Trails
+  -  Restaurants
+  -  Cafes
+  -  Historical Sites
+  -  Trails
 - **Place Details** - Click markers to see name, rating, address, description
 - **Category Filter** - Filter places by type with live counts
 
-### 🌍 City Search
+###  City Search
 - **Global Search** - Search any city worldwide
 - **Geocoding** - Nominatim API for city coordinate lookup
 - **Auto-zoom** - Automatically centers and zooms to searched city
 - **Fallback Handling** - Shows demo data if API is busy
 
-### 👥 Real-time Tracking
+###  Real-time Tracking
 - **Socket.io Integration** - WebSocket-based real-time communication
 - **Multi-user Support** - See other online users on the map
 - **Live Location Updates** - Positions update in real-time
@@ -74,7 +74,7 @@ Location Tracker is a full-stack web application that allows users to:
 - **User Markers** - Green dots for other users, blue for yourself
 - **Connection Status** - Online/offline indicators
 
-### 🎨 UI/UX Design
+###  UI/UX Design
 - **Professional Dark Theme** - Matte black (#1a1a1a) throughout
 - **Consistent Design Language** - Login, Register, Map all match
 - **Smooth Animations** - Panel transitions, hover effects
@@ -84,7 +84,7 @@ Location Tracker is a full-stack web application that allows users to:
 
 ---
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 ### Backend
 - **Node.js** (v18+) - JavaScript runtime
@@ -114,7 +114,7 @@ Location Tracker is a full-stack web application that allows users to:
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 MERN-assignment/
@@ -159,7 +159,7 @@ MERN-assignment/
 
 ---
 
-## 🚀 Installation & Setup
+##  Installation & Setup
 
 ### Prerequisites
 - **Node.js** v18+ installed
@@ -210,7 +210,7 @@ npm start
 
 ---
 
-## 📖 How to Use
+##  How to Use
 
 ### 1. **Register an Account**
 - Go to http://localhost:3000
@@ -254,13 +254,13 @@ npm start
 
 ### 7. **Map Controls**
 - **Zoom Controls** - Bottom-left (+/-)
-- **Find Location** - Bottom-right (📍) button
+- **Find Location** - Bottom-right () button
 - **Toggle Panels** - Close/open left and right sidebars
 - **Reset** - Return to Delhi demo data
 
 ---
 
-## 🔌 API Endpoints
+##  API Endpoints
 
 ### Authentication
 
@@ -343,7 +343,7 @@ Response:
 
 ---
 
-## 🔌 Socket.io Events
+##  Socket.io Events
 
 ### Client → Server
 
@@ -397,7 +397,7 @@ socket.on('userLeft', (socketId) => {
 
 ---
 
-## 🗄️ Database Schema
+##  Database Schema
 
 ### Users Collection
 ```javascript
@@ -432,7 +432,7 @@ socket.on('userLeft', (socketId) => {
 
 ---
 
-## 🎨 Design Decisions
+##  Design Decisions
 
 ### Dark Theme
 - **Why:** Professional, modern look; reduces eye strain
@@ -460,7 +460,7 @@ socket.on('userLeft', (socketId) => {
 
 ---
 
-## ⚠️ Known Limitations
+##  Known Limitations
 
 ### OpenStreetMap API
 - **Rate Limited:** ~2 requests/second
@@ -483,7 +483,7 @@ socket.on('userLeft', (socketId) => {
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 ### High Priority
 - [ ] Privacy controls (who can see your location)
@@ -510,7 +510,7 @@ socket.on('userLeft', (socketId) => {
 
 ---
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### MongoDB Connection Failed
 ```bash
@@ -562,47 +562,47 @@ PORT=5001
 
 ---
 
-## 📚 Learning Outcomes
+##  Learning Outcomes
 
 This project demonstrates understanding of:
 
 ### Frontend
-- ✅ React hooks (useState, useEffect, useContext, useRef)
-- ✅ React Router (BrowserRouter, Routes, protected routes)
-- ✅ Context API for state management
-- ✅ API integration with Axios
-- ✅ WebSocket client integration
-- ✅ Leaflet maps in React
-- ✅ Form handling and validation
-- ✅ Responsive UI design
+-  React hooks (useState, useEffect, useContext, useRef)
+-  React Router (BrowserRouter, Routes, protected routes)
+-  Context API for state management
+-  API integration with Axios
+-  WebSocket client integration
+-  Leaflet maps in React
+-  Form handling and validation
+-  Responsive UI design
 
 ### Backend
-- ✅ Express.js server setup
-- ✅ MongoDB with Mongoose ODM
-- ✅ RESTful API design
-- ✅ JWT authentication
-- ✅ Password hashing with bcrypt
-- ✅ Socket.io WebSocket server
-- ✅ CORS configuration
-- ✅ Environment variables
-- ✅ Error handling
+-  Express.js server setup
+-  MongoDB with Mongoose ODM
+-  RESTful API design
+-  JWT authentication
+-  Password hashing with bcrypt
+-  Socket.io WebSocket server
+-  CORS configuration
+-  Environment variables
+-  Error handling
 
 ### Database
-- ✅ MongoDB schema design
-- ✅ GeoJSON for geospatial data
-- ✅ 2dsphere indexes
-- ✅ CRUD operations
-- ✅ Database seeding
+-  MongoDB schema design
+-  GeoJSON for geospatial data
+-  2dsphere indexes
+-  CRUD operations
+-  Database seeding
 
 ### DevOps
-- ✅ Environment configuration
-- ✅ Concurrent server management
-- ✅ API proxy setup
-- ✅ Error handling and fallbacks
+-  Environment configuration
+-  Concurrent server management
+-  API proxy setup
+-  Error handling and fallbacks
 
 ---
 
-## 📸 Screenshots
+##  Screenshots
 
 *Include screenshots of:*
 - [ ] Login page
@@ -615,7 +615,7 @@ This project demonstrates understanding of:
 
 ---
 
-## 👨‍💻 Development
+##  Development
 
 ### Running in Development
 ```bash
@@ -640,13 +640,13 @@ npm run build
 
 ---
 
-## 📄 License
+##  License
 
 This is a college assignment project for educational purposes.
 
 ---
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - **OpenStreetMap** - Map tiles and data
 - **Nominatim** - Geocoding service
@@ -657,6 +657,6 @@ This is a college assignment project for educational purposes.
 
 ---
 
-**Built with ❤️ for ICT 3230 Full Stack Development**
+**Built with  for ICT 3230 Full Stack Development**
 
 *Last Updated: March 4, 2026*
