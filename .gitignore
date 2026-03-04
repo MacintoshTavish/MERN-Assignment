@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment variables
+.env
+
+# Build files
+build/
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Screenshots (already in separate folder)
+screenshots/
+
+# PDF and ZIP (submission files, not source code)
+*.pdf
+*.zip
+
+# Misc
+.cache/
+.temp/
